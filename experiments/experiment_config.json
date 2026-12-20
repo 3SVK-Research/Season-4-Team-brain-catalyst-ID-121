@@ -1,0 +1,8 @@
+{
+  "random_seed": 42,
+  "test_size": 0.25,
+  "split": "stratified",
+  "baseline": "TF-IDF + Logistic Regression",
+  "status": "configured",
+  "adaption_status": "not invoked; no account-provided endpoint or SDK contract supplied"
+}

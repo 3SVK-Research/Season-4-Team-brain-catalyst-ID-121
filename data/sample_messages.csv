@@ -1,0 +1,48 @@
+message,label,language,risk_category,source,synthetic
+"Your account meeting is at 10 AM tomorrow.",legitimate,english,none,team-authored, true
+"Please review the project document before Friday.",legitimate,english,none,team-authored,true
+"Your parcel will arrive between 2 PM and 5 PM.",legitimate,english,none,team-authored,true
+"The class has been postponed to Monday.",legitimate,english,none,team-authored,true
+"Please send the requested document through the official portal.",legitimate,english,none,team-authored,true
+"Tomorrow interview undi office lo.",legitimate,telugu_english_code_mixed,none,team-authored,true
+"Mee parcel expected delivery evening lo.",legitimate,telugu_english_code_mixed,none,team-authored,true
+"Meeting 3 PM ki conference room lo jarugutundi.",legitimate,telugu_english_code_mixed,none,team-authored,true
+"Bank statement mee registered email ki pampinchanu.",legitimate,telugu_english_code_mixed,none,team-authored,true
+"ఈరోజు భేటీ సాయంత్రం అయిదు గంటలకు ఉంది.",legitimate,telugu,none,team-authored,true
+"మీ పుస్తకం ముందస్తు శుక్రవారం తిరిగి ఇవ్వాలి.",legitimate,telugu,none,team-authored,true
+"సమావేశం కొత్త తేదీకి మార్చబడింది.",legitimate,telugu,none,team-authored,true
+"మీరు ఈరోజు అధికారిక పోర్టల్ ద్వారా ఫారం సమర్పించండి.",legitimate,telugu,none,team-authored,true
+"Urgent: verify your bank account now or it will be blocked. Share OTP immediately.",scam,english,account_verification,team-authored,true
+"Congratulations! Claim your prize by paying a small fee through this link.",scam,english,payment_request,team-authored,true
+"Your package is held at customs. Pay clearance fee now to avoid cancellation.",scam,english,fake_delivery,team-authored,true
+"We are from support. Confirm password and card PIN to unlock account.",scam,english,impersonation,team-authored,true
+"Investment guaranteed 500 percent profit. Send money today.",scam,english,payment_request,team-authored,true
+"You won a lottery. Click the link and enter bank details.",scam,english,phishing,team-authored,true
+"Police case registered. Pay fine urgently to avoid arrest.",scam,english,impersonation,team-authored,true
+"Your SIM will disconnect today. Update KYC and share OTP.",scam,english,account_verification,team-authored,true
+"Salary refund pending. Pay processing charge by 10 PM.",scam,english,payment_request,team-authored,true
+"మీ బ్యాంక్ ఖాతా బ్లాక్ అవుతుంది. వెంటనే OTP పంపండి.",scam,telugu,account_verification,team-authored,true
+"మీ ప్యాకేజీ అడ్డగించబడింది. ఇప్పుడు క్లియరెన్స్ ఫీజు చెల్లించండి.",scam,telugu,fake_delivery,team-authored,true
+"మీరు లాటరీ గెలిచారు. లింక్ మీద క్లిక్ చేసి బ్యాంక్ వివరాలు ఇవ్వండి.",scam,telugu,phishing,team-authored,true
+"పోలీస్ కేసు నమోదైంది. వెంటనే జరిమానా కట్టండి.",scam,telugu,impersonation,team-authored,true
+"పెట్టుబడి పెట్టండి, guarantee 500 percent profit.",scam,telugu,payment_request,team-authored,true
+"మీ account block అవుతుంది urgent ga OTP pampandi.",scam,telugu_english_code_mixed,account_verification,team-authored,true
+"Prize claim cheyyadaniki small fee pay cheyandi.",scam,telugu_english_code_mixed,payment_request,team-authored,true
+"Package customs lo held ayindi, clearance fee pay now.",scam,telugu_english_code_mixed,fake_delivery,team-authored,true
+"Nenu bank manager ani cheptunnanu, password and PIN share cheyandi.",scam,telugu_english_code_mixed,impersonation,team-authored,true
+"Guaranteed returns, urgent ga money invest cheyandi.",scam,telugu_english_code_mixed,payment_request,team-authored,true
+"Lottery win ayyindi, link open chesi bank details enter cheyandi.",scam,telugu_english_code_mixed,phishing,team-authored,true
+"SIM KYC update avvakapothe today disconnect avuthundi.",scam,telugu_english_code_mixed,account_verification,team-authored,true
+"Your UPI KYC is incomplete. Tap link and enter PIN.",scam,english,account_verification,team-authored,true
+"We detected unusual activity. Reply with the one-time code.",scam,english,account_verification,team-authored,true
+"Courier retry failed. Pay redelivery charge immediately.",scam,english,fake_delivery,team-authored,true
+"Tax refund available. Pay identity-verification fee.",scam,english,payment_request,team-authored,true
+"Boss: I am in meeting. Buy gift cards and share codes.",scam,english,impersonation,team-authored,true
+"Hi, can you send me the office address?",legitimate,english,none,team-authored,true
+"The library closes at 6 PM today.",legitimate,english,none,team-authored,true
+"Please join the scheduled team call.",legitimate,english,none,team-authored,true
+"మీరు ఎప్పుడు కలవగలరు?",legitimate,telugu,none,team-authored,true
+"రేపు సమావేశం సభాగారంలో ఉంటుంది.",legitimate,telugu,none,team-authored,true
+"Project review Friday ki schedule chesamu.",legitimate,telugu_english_code_mixed,none,team-authored,true
+"Nenu tomorrow office ki vasta.",legitimate,telugu_english_code_mixed,none,team-authored,true
+"Official notice: submit form at the reception.",legitimate,english,none,team-authored,true
